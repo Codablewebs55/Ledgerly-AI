@@ -12,3 +12,6 @@ dist-ssr
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# Netlify CLI site link
+.netlify
